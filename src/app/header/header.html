@@ -1,0 +1,29 @@
+<div class="bg-success d-flex justify-content-between align-items-center mt-3 text-light p-3">
+
+    <h5>Cookpedia <i class="fa-solid fa-kitchen-set"></i></h5>
+
+    <ul class="nav-list">
+        <li><a routerLink="/">Home</a></li>
+        <li><a routerLink="/recipes">Recipes</a></li>
+        <li><a routerLink="/About">About</a></li>
+        <li><a routerLink="/contact">Contact</a></li>
+    </ul>
+
+    <div class="dropdown">
+  <button class="btn text-light dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false">
+     <i class="fa-solid fa-user"></i>
+  </button>
+  <ul class="dropdown-menu">
+    @if (token) {
+      <li><a class="dropdown-item" routerLink="/login">Profile</a></li>
+    <li><button class="dropdown-item" (click)="onLogoutClick()">Logout</button></li>
+    }@else{
+      <li><a class="dropdown-item" routerLink="/login">Login</a></li>
+    <li><a class="dropdown-item" routerLink="/register">Register</a></li>
+    }
+    
+   
+  </ul>
+</div>
+
+</div>

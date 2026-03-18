@@ -1,0 +1,44 @@
+<!-- <p>login works!</p> -->
+ <app-header></app-header>
+<!-- <p>login works!</p> -->
+
+<div class="">
+  <div
+    class="container d-flex justify-content-center align-items-center flex-column mx-5"
+    style="
+      height: 100vh;
+     
+      background-image: url('https://static.vecteezy.com/system/resources/thumbnails/033/027/755/small_2x/flat-lay-vegetables-on-white-background-food-and-diet-concept-ai-generated-free-photo.jpg');
+      background-size: cover;
+    "
+  >
+    <h1>Login</h1>
+    <p>More than 100 plus Recipes from around the world</p>
+    <form [formGroup]="loginForm" (ngSubmit)="onLoginClick()" novalidate="" class="shadow border rounded p-5 mt-5" style="width: 400px">
+      <div class="mb-5 text-center">
+        <h3><i class="fa-solid fa-graduation-cap"></i> Cookpedia</h3>
+      </div>
+      <div class="mb-1">
+        <input
+          name="email"
+          formControlName="email"
+          type="email"
+          placeholder="EMail"
+          class="form-control"
+        />
+      </div>
+      <!---->
+      <div class="mb-3">
+        <input
+          name="password"
+          formControlName="password"
+          type="password"
+          placeholder="Password"
+          class="form-control"
+        />
+      </div>
+      <!---->
+      <div class="d-grid mt-3"><button type="submit" class="btn btn-success">Login</button></div>
+    </form>
+  </div>
+</div>

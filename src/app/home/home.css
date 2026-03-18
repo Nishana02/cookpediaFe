@@ -1,0 +1,34 @@
+.hero-container {
+  position: relative;        /* Important */
+  width: 100%;
+  height: 400px;
+  overflow: hidden;
+  margin-top: 150px;
+}
+
+.hero-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.hero-content {
+  position: absolute;        /* Absolute positioning */
+  top: 50%;
+  right: 8%;                 /* Adjust left/right as needed */
+  transform: translateY(-50%);
+  background-color: #f1f1f1;
+  padding: 40px;
+  width: 400px;
+  border-radius: 8px;
+}
+
+.hero-content h2 {
+  font-size: 28px;
+  font-weight: 600;
+}
+
+.hero-content p {
+  margin-top: 10px;
+  color: #555;
+}

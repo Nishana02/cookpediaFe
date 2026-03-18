@@ -1,0 +1,105 @@
+<div class="container">
+  <app-header></app-header>
+  <div class="bg-success ">
+    <div style="margin: 0px 300px ">
+      <div class="d-flex text-light">
+        <div>
+          <h1>The Easiest Way To Make Your Favorite Meal</h1>
+          <p>
+            Discover 100+ recipes in your hand with the best recipe. Help you to find the easiest
+            way to cook.
+          </p>
+          <button class="btn btn-success">Explore Our Recipes</button>
+        </div>
+        <img
+          width="250"
+          class="img-fluid"
+          src="https://www.pngall.com/wp-content/uploads/2/Healthy-Meal.png"
+          alt=""
+        />
+      </div>
+    </div>
+  </div>
+  <div style="margin-top: 80px">
+    <div class="d-flex justify-content-between">
+      <div>
+        <h2>Popular Recipe of the Week</h2>
+        <h6 class="mt-4">Our Most popular recipes of the week</h6>
+      </div>
+      <a class="mt-5" href="">View All</a>
+    </div>
+    <div class=" row my-3">
+                <!-- each recipe card -->
+                 @for (item of limitedRecipes; track $index) {
+                  <div class="col-lg-4">
+                    <div class="p-3">
+                        <img class="card-img-top" [src]="item.image" alt="">
+                        <div class="card-body">
+                            <h5 class="card-title">{{item.name}}</h5>
+                        </div>
+                    </div>
+                </div>
+
+                 }
+                
+
+            
+        </div>
+  </div>
+  <div class="hero-container">
+    <img
+      src="https://img.freepik.com/free-photo/colorful-assortment-vegetables-with-copy-space_23-2148655371.jpg?semt=ais_hybrid&w=740"
+      alt=""
+      class="hero-image"
+    />
+
+    <div class="hero-content">
+      <h2>50+ Recipes That Very Quick And Fast</h2>
+      <p>Find the perfect food ideas to start your day with the quick and easiest way.</p>
+    </div>
+  </div>
+  <div class="bg-success mt-5">
+    <div
+      class="d-flex justify-content-between align-items-center gap-4 align-items-center p-5 h-50"
+      style="margin: 0px 50px"
+    >
+      <img
+        class="w-50"
+        src="https://png.pngtree.com/png-clipart/20230918/original/pngtree-flat-icons-of-electronic-devices-realistic-illustrations-of-smartphone-tablet-laptop-png-image_12330721.png"
+        alt=""
+      />
+      <div class="ms-5 text-light">
+        <h2 class="text-center">Download App</h2>
+        <h5 class="text-center">
+          Download the App from Apple Store or Google PlayStore for a better experience
+        </h5>
+        <div class="d-flex align-items-center" style="margin-left: 70px">
+          <img
+            class="w-50"
+            src=""
+            alt=""
+          />
+          <img
+            class="w-50"
+            src="https://benic360.com/wp-content/uploads/2020/06/apple-store-icon-png-8.png"
+            alt=""
+          />
+        </div>
+      </div>
+    </div>
+  </div>
+  <h1 class="text-center mt-5">Client Testimonials</h1>
+ <div class="row mt-4">
+@for (item of reviewList; track $index) {
+  <div class="col-lg-4 mb-3">
+    <div class="card p-3 border  border-3 border-black">
+      <div class="card-body">
+        <h5>{{item.name}}</h5>
+        <h6 class="text-muted">{{item.email}}</h6>
+        <p>{{item.message}}</p>
+      </div>
+    </div>
+  </div>
+}
+</div>
+</div>

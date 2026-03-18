@@ -1,0 +1,30 @@
+
+<div class="row">
+   <div class="col-3"><app-sidebar></app-sidebar></div>
+  <div class="col-9">
+        <h1 class="text-center">
+            Users
+        </h1>
+      <table class="table">
+  <thead>
+    <tr>
+      <th scope="col">RecipeID</th>
+      <th scope="col">RecipeName</th>
+      <th scope="col">RecipeCuisine</th>
+      <th scope="col">Count</th>
+    </tr>
+  </thead>
+  <tbody>
+    @for (item of downloads; track $index) {
+        <tr>
+      <th scope="row">{{item.RecipeID}}</th>
+      <td>{{item.recipeName}}</td>
+      <td>{{item.RecipeCuisine}}</td>
+      <td>{{item.count}}</td>
+    </tr>
+    }
+    
+  </tbody>
+</table>  
+    </div>
+</div>
